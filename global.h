@@ -1,0 +1,1 @@
+unsigned long long* (*getGlobal)(int index) = (unsigned long long* (*)(int))0x16C3A00; //0x1E16F40 + 0x400000 = 0x2216F40//ps4 C1 F8 12 48 63 C8 81 E7 FF FF 03 00  0x12C3A00 + 0x400000 = 0x16C3A00//ps5 C1 F8 12 48 8B 89 28 01 00 00 48 69           
